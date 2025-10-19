@@ -13,16 +13,17 @@ profilePicInput.addEventListener('change', (e) => {
 });
 
 
-
-const updateTime = () => setInterval(showTime, 1);
+/* function to update the current time for every 5 minutes*/
+const updateTime = () => setInterval(showTime, 5000);
 
 function showTime() {
-    let Time = Date.now();
-    document.getElementById("display-current-time").innerText = Time;
+    let time = Date.now();
+    document.getElementById("display-current-time").innerText = `Current time: ${time}`;
     updateTime();
 }
 
 showTime();
+
 
 
 
